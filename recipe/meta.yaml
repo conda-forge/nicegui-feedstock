@@ -11,7 +11,7 @@ source:
 
 build:
   noarch: python
-  number: 0
+  number: 1
   script:
     # The archive has no .git, so poetry-dynamic-versioning otherwise resolves
     # against whatever repository encloses the build directory.
@@ -29,26 +29,24 @@ requirements:
     - poetry-dynamic-versioning >=1.0.0,<2.0.0
   run:
     - python >={{ python_min }}
-    - typing-extensions >=4.0.0
     - markdown2 >=2.4.7,!=2.4.11
     - pygments >=2.20.0,<3.0.0
     - starlette >=1.3.1
     - uvicorn-standard >=0.22.0
-    - fastapi >=0.109.1,!=0.123.5
+    - fastapi >=0.143.1
     - python-socketio >=5.16.2
     - jinja2 >=3.1.6,<4
     - python-multipart >=0.0.31
     - orjson >=3.11.5
     - itsdangerous >=2.1.2,<3
     - aiofiles >=23.1.0
-    - httpx >=0.24.0
+    - httpx2 >=2.12.0
     - ifaddr >=0.2.0
     - docutils >=0.19
     - h11 >=0.16.0
     - anyio >=4.14.2
-    - aiohttp >=3.14.3
+    - aiohttp >=3.14.4
     - multidict >=6.9.1
-    - certifi >=2024.07.04
     - pydantic-core >=2.35.0
     - python-dotenv >=1.2.2
     - idna >=3.15
