@@ -1,5 +1,5 @@
 {% set name = "nicegui" %}
-{% set version = "4.1.0" %}
+{% set version = "4.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,11 +7,11 @@ package:
 
 source:
   url: https://github.com/zauberzeug/nicegui/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: d1a726f71a107afe72ae141175f6d3332b71e65e6336a47fa0cac21ee834d262
+  sha256: 046482f07fa86b779deb1b64450d49ebf657f0e4f4fca10ba6f1ea528ddb9b7c
 
 build:
   noarch: python
-  number: 1
+  number: 0
   script:
     # The archive has no .git, so poetry-dynamic-versioning otherwise resolves
     # against whatever repository encloses the build directory.
